@@ -1,0 +1,4 @@
+upstream: https://github.com/zircote/swagger-php
+commit: 39fecd2fdace8aded33b4652ca563c49682b38f7
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
